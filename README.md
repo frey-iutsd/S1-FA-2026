@@ -11,6 +11,9 @@ Tous les documents du cours sont ici. Pour télécharger un fichier : cliquez de
 | 1 | — | Fichiers et dossiers, ZIP ; styles, recherche, tableau, sommaire (Word) | [fiche](word1/seance1-FA.pdf), [diaporama](word1/seance1-FA-slides.pdf), [texte Yellowstone](word1/ParcNationalYellowstone.txt) |
 | 2 | 4 nov., **à distance** | Word en ligne : lettre (retraits, tabulations, styles), rapport (styles, listes, tableau, en-têtes, PDF) | [fiche](word2/seance2-FA.pdf), [vos fichiers](word2/fichiers/) |
 | 3 | 18 nov., en salle | PowerPoint en ligne : dispositions, thème, images, alignement, pied de page, notes, PDF | [fiche](ppt1/seance3-FA.pdf), [diaporama](ppt1/seance3-FA-slides.pdf), [texte](ppt1/texte-presentation.txt), [images](ppt1/images/) |
+| 4 | 2 déc., en salle | PowerPoint installé : masque des diapositives, charte graphique, graphiques, SmartArt, tableau | [fiche](ppt2/fiche-ppt2.pdf), [diaporama](ppt2/seance4-FA-slides.pdf), [texte](ppt2/texte-rouages.txt), [logo](ppt2/images/logo-rouages.png) |
+
+**Examens : lundi 11 janvier 2027, salle E502.** Word le matin (GCFF + GPRH 9 h 30, GEMA 11 h), PowerPoint l'après-midi (GCFF + GPRH 13 h 30, GEMA 15 h).
 
 ## Séance 2 : vos fichiers
 
@@ -36,3 +39,5 @@ Word en ligne est **gratuit** avec un compte Microsoft personnel, sans abonnemen
 Prévenez l'enseignant dans la conversation de l'équipe si vous passez par cette solution.
 
 **Séance 3** : même principe avec la présentation `presentation` du devoir **ppt1** ; joignez `Prénom-Nom-presentation.pdf`, puis **Remettre**. La solution de secours est la même (PowerPoint en ligne sur microsoft365.com, puis **Fichier → Créer une copie → Télécharger une copie** et joindre le `.pptx`).
+
+**Séance 4** : dans le devoir **ppt2**, joignez vos deux fichiers `Prénom-Nom-ppt2.pptx` et `Prénom-Nom-ppt2.pdf` (**Joindre → Charger à partir de cet appareil**), puis **Remettre**. Le masque des diapositives n'existe que dans PowerPoint installé.
