@@ -42,7 +42,7 @@ Contenu :
 - 790 000 € de chiffre d'affaires en 2025
 
 ==================================================================
-Diapositive 3 — disposition « Chiffre clé » (celle que vous créez)
+Diapositive 3 — disposition « Graphique et commentaire » (celle que vous créez)
 ==================================================================
 Titre :
 Un chiffre d'affaires multiplié par deux en trois ans
@@ -63,7 +63,7 @@ Notes de l'orateur :
 L'atelier de Saint-Denis tourne à pleine capacité : nous refusons des clients chaque semaine au printemps, et le délai de réparation dépasse dix jours.
 
 ==================================================================
-Diapositive 4 — disposition « Chiffre clé »
+Diapositive 4 — disposition « Graphique et commentaire »
 ==================================================================
 Titre :
 Trois activités qui se complètent
